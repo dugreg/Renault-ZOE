@@ -441,7 +441,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3206"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "SoH", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
+    {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "339D"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
