@@ -457,7 +457,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "2002"}, "freq": 10,
   "signals": [
-    {"id": "ZOE_SOC_EVC", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "percent" }, "name": "State of charge, vehicle controller"}
+    {"id": "ZOE_SOC_EVC", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "percent" }, "name": "State of charge, vehicle controller", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "DADA", "rax": "DA", "cmd": {"22": "2003"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -560,10 +560,6 @@
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9001"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "ZOE_SOC_9001", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "percent" }, "name": "State of charge, battery controller"}
-  ]},
-{ "hdr": "DADB", "rax": "DB", "cmd": {"22": "9002"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2022 },
-  "signals": [
-    {"id": "ZOE_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "State of charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9003"}, "freq": 60, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
