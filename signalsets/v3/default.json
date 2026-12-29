@@ -441,7 +441,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3206"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_RAW_7E4_3206", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3206", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
+    {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "SoH", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "339D"}, "freq": 5, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
@@ -451,6 +451,10 @@
   "signals": [
     {"id": "ZOE_INV_T_PEB", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter temperature, power electronics"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3422"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
+  "signals": [
+    {"id": "ZOE_EXT_TEMP", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "celsius" }, "name": "External temperature", "description": "External temperature"}
+  ]},    
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3451"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_RAW_7E4_3451", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3451", "description": "Captured to learn this reply's layout. Candidate: driving range."}
