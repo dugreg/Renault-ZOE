@@ -14,7 +14,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":80, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
+    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":100, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33DE"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
