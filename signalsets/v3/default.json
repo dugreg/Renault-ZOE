@@ -2,7 +2,7 @@
   "commands": [
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3206"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 8, "max": 655.35, "div": 100, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
+    {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 8, "max": 655.35, "div": 1, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3422"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
@@ -14,7 +14,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 60, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":20, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
+    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":50, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33DE"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
