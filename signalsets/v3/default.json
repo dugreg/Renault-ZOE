@@ -6,15 +6,15 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3422"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_EXT_TEMP", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "celsius" }, "name": "External temperature", "description": "External temperature"}
+    {"id": "ZOE_EXT_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 65535, "unit": "celsius" }, "name": "External temperature", "description": "External temperature"}
   ]},    
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "2002"}, "freq": 10,
   "signals": [
     {"id": "ZOE_SOC_EVC", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "percent" }, "name": "State of charge, vehicle controller", "suggestedMetric": "stateOfCharge"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 60, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":50, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
+    {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 16777.215, "div":80, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33DE"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
