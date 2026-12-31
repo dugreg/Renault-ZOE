@@ -18,7 +18,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33DE"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "ZOE_ODO_TRIP", "path": "Trips", "fmt": { "len": 24, "max": 16777215,  "div": 1, "unit": "kilometers" }, "name": "Trip Odometer", "suggestedMetric": "odometer"}
+    {"id": "ZOE_TRIP_DISTANCE", "path": "Trips", "fmt": { "len": 32, "max": 429496.7295, "div": 10000, "unit": "kilometers" }, "name": "Trip distance"}
   ]}
 ]
 }
