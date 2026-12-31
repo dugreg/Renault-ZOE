@@ -4,7 +4,7 @@
   "signals": [
     {"id": "ZOE_SOH_EVC", "path": "Battery", "fmt": { "len": 8, "max": 655.35, "div": 1, "unit": "percent" }, "name": "State of health", "suggestedMetric": "stateOfHealth"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "3422"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33B1"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_EXT_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "External temperature", "description": "External temperature"}
   ]},    
