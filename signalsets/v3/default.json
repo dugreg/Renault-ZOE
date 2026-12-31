@@ -16,6 +16,10 @@
   "signals": [
     {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "2006"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
+  "signals": [
+    {"id": "ZOE_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "cmd": {"22": "33DD"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_TRIP_ENERGY", "path": "Trips", "fmt": { "len": 24, "max": 16777.215, "div": 1000, "unit": "kilowattHours" }, "name": "Trip energy consumed"}
