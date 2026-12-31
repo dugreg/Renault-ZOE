@@ -12,7 +12,7 @@
   "signals": [
     {"id": "ZOE_SOC_EVC", "path": "Battery", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "percent" }, "name": "State of charge, vehicle controller", "suggestedMetric": "stateOfCharge"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "320C"}, "freq": 10, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "ZOE_HV_E_AVAIL", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "kilowattHours" }, "name": "High voltage battery available energy"}
   ]},
